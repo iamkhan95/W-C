@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Word & Character Counter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="header-left">
+            <img src="profile.png" alt="College Logo" class="college-logo">
+            <div>
+                <h1>Your College Name</h1>
+                <p>Student Project Portal</p>
+            </div>
+        </div>
+        <div class="header-right">
+            <img src="profile.png" alt="Profile" class="profile-icon">
+            <span>Student Name</span>
+        </div>
+    </header>
+
+    <!-- Cards Section -->
+    <section class="cards-container">
+        <div class="card">
+            <img src="profile.png" alt="Teacher">
+            <h3>Dr. A.K. Sharma</h3>
+            <p>Head of Computer Science Department</p>
+        </div>
+        <div class="card">
+            <img src="profile.png" alt="Teacher">
+            <h3>Prof. R. Verma</h3>
+            <p>Guidance & Mentoring</p>
+        </div>
+        <div class="card">
+            <img src="profile.png" alt="Teacher">
+            <h3>Mrs. S. Patel</h3>
+            <p>Project Coordinator</p>
+        </div>
+    </section>
+
+    <!-- Open Counter Button -->
+    <div class="button-container">
+        <button id="openCounterBtn">Open Counter</button>
+    </div>
+
+    <!-- Counter Section -->
+    <section id="counterSection" class="hidden">
+        <h2>Word & Character Counter</h2>
+        <textarea id="textInput" placeholder="Type or paste your text here..."></textarea>
+        <div class="counter-stats">
+            <p>Words: <span id="wordCount">0</span></p>
+            <p>Characters: <span id="charCount">0</span></p>
+        </div>
+        <button id="closeCounterBtn" class="close-btn">Close Counter</button>
+    </section>
+
+   <section class="student-submissions">
+    <h2>Project Submitted by</h2>
+    <div class="student-cards">
+        <div class="student-card">
+            <img src="profile.png" alt="Student Photo">
+            <h3>John Doe</h3>
+            <p>Roll No: 101</p>
+            <p>Project: Word & Character Counter</p>
+            <p>Submitted On: 10 Aug 2025</p>
+        </div>
+        <div class="student-card">
+            <img src="profile.png" alt="Student Photo">
+            <h3>Jane Smith</h3>
+            <p>Roll No: 102</p>
+            <p>Project: Word & Character Counter</p>
+            <p>Submitted On: 10 Aug 2025</p>
+        </div>
+        <div class="student-card">
+            <img src="profile.png" alt="Student Photo">
+            <h3>Michael Johnson</h3>
+            <p>Roll No: 103</p>
+            <p>Project: Word & Character Counter</p>
+            <p>Submitted On: 9 Aug 2025</p>
+        </div>
+    </div>
+</section>
+
+
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Your College Name. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
